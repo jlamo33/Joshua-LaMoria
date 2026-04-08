@@ -4,6 +4,7 @@ public class App {
 
         System.out.println(" Product || " + peasentMulti(2092, 822));
         System.out.println(" Product || " + peasentMulti(123, 568));
+        System.out.println(" Product || " + peasentMulti(34, 2));
     }
 
     // Peasent Multiplication Algorithm
